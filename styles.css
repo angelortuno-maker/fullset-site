@@ -33,7 +33,8 @@ body { margin: 0; background: var(--bg); color: var(--ink); font: 400 17px/1.5 v
 @media (min-width: 1024px) { body { font-size: 20px; } }
 img { max-width: 100%; height: auto; display: block; }
 a { color: inherit; }
-:focus-visible { outline: 2px solid var(--volt); outline-offset: 3px; border-radius: 4px; }
+:focus-visible { outline: 2px solid var(--ink); outline-offset: 3px; border-radius: 4px; }
+.on-ink :focus-visible, .footer :focus-visible { outline-color: var(--volt); }
 .skip { position: absolute; left: -9999px; top: 8px; z-index: 10; background: var(--ink); color: var(--on-dark); padding: 10px 16px; border-radius: 20px; }
 .skip:focus { left: 8px; }
 .wrap { max-width: var(--max); margin: 0 auto; padding: 0 var(--gutter); }
